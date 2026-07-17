@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="az">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <title>Vətəndaş müraciətləri (Demo)</title>    
+
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 10px;
+            background-color: #f0f2f5;
+            overflow-x: hidden;
+        }
+        .container {
+            background-color: #fff;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        /* Dashboard və mətn arasındakı boşluğu yox etmək üçün */
+        .tableauPlaceholder {
+            margin: 0 auto !important;
+            overflow: hidden !important; 
+            border: none !important;
+            padding: 0 !important;
+        }
+        iframe.tableauViz {
+            margin: 0 !important;
+            padding: 0 !important;
+            border: none !important;
+        }
+        h3 { color: #1a5da4; text-align: center; margin-top: 20px; }
+        
+        .content { 
+            padding: 10px; 
+            margin-top: 0px; /* Dashboard-un tam altına yapışması üçün */
+        }
+        
+        video {
+            display: block;
+            margin: 20px auto;
+            max-width: 100%;
+            border-radius: 8px;
+        }
+
+        .footer-note { 
+            font-size: 14px; 
+            color: #666; 
+            border-left: 5px solid #1a5da4; 
+            padding: 10px 15px;
+            background: #f9f9f9;
+        }
+
+        /* Mobil telefonlar üçün xüsusi tənzimləmə */
+        @media (max-width: 600px) {
+            .container { padding: 10px; }
+            .content { padding: 5px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class='tableauPlaceholder' id='viz1764167677101' style='position: relative'>
+        <noscript>
+            <a href='#'><img alt='Dashboard' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;DQ&#47;Goygol_qebul_dahsboard&#47;Bolum1_1&#47;1_rss.png' /></a>
+        </noscript>
+        <object class='tableauViz' style='display:none;'>
+            <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> 
+            <param name='name' value='Goygol_qebul_dahsboard&#47;Bolum1_1' />
+            <param name='tabs' value='no' />
+            <param name='toolbar' value='no' /> 
+            <param name='device' value='desktop' /> 
+        </object>
+    </div>
+
+    <script type='text/javascript'>
+        var divElement = document.getElementById('viz1764167677101');
+        var vizElement = divElement.getElementsByTagName('object')[0];
+        
+        function adjustViz() {
+            var width = divElement.offsetWidth;
+            vizElement.style.width = '100%';
+            
+            if (width > 800) {
+                // PC üçün hündürlük
+                vizElement.style.height = '850px'; 
+            } else {
+                // Mobil üçün hündürlüyü azaltdıq ki, mətnlə arada boşluq qalmasın
+                vizElement.style.height = '800px'; 
+            }
+        }
+        adjustViz();
+        window.addEventListener('resize', adjustViz);
+
+        var scriptElement = document.createElement('script');
+        scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+        vizElement.parentNode.insertBefore(scriptElement, vizElement);
+    </script>
+
+    <div class="content">
+        <p style="font-size: 1.1em;"><strong>Dövlət orqanlarında vətəndaş müraciətlərinin statistikasını və təhlilini necə daha effektiv etmək olar?</strong></p>
+        
+        <p>Rəhbər şəxslərin mövcud mənzərəni saniyələr içində analiz etməsinə və qərarvermə prosesini sürətləndirməsinə imkan verən <strong>Tableau</strong> əsaslı analitik panel (dashboard) nümunəsini təqdim edirəm.</p>
+        
+        <p>Müasir idarəçilikdə statistik məlumatların sadəcə toplanması kifayət deyil, onların düzgün vizuallaşdırılması zəruridir. Kağız üzərində və ya statik Excel cədvəllərində hesabat aparmaq həm vaxt itkisidir, həm də dərin analiz imkanlarını məhdudlaşdırır.</p>
+        
+        <p><strong>Analitik panelin əsas üstünlüyü – DİNAMİK İNTERAKTİVLİK:</strong><br> 
+        Hazırladığım bu həll yolu ilə hər hansı bir göstəricini seçdikdə, bütün panellər avtomatik olaraq həmin seçimə uyğun yenilənir.</p>
+        
+        <p><strong>Paneldə əks olunan əsas statistik göstəricilər:</strong></p>
+        <ul>
+            <li><strong>Aylıq dinamika:</strong> Müraciətlərin mövsümi və ya aylıq dəyişmə trendləri.</li>
+            <li><strong>Müraciət mövzuları:</strong> Vətəndaşları ən çox narahat edən məsələlərin reytinqi.</li>
+            <li><strong>Sosial status:</strong> Müraciət edənlərin demoqrafik və sosial mənsubiyyəti.</li>
+            <li><strong>İcra vəziyyəti:</strong> Həll olunan, icraatda olan və ya yönləndirilən müraciətlərin dəqiq sayı.</li>
+            <li><strong>Fərdi siyahı:</strong> Seçilən filtrlərə uyğun müraciətlərin detallı reyestri.</li>
+        </ul>
+        
+        <p class="footer-note">📌 <em>Qeyd: Analitik paneldə istifadə olunan bütün adlar və rəqəmlər şərtidir (demo xarakterlidir).</em></p>
+    </div>
+
+    <h3>🎥 Video təqdimat</h3>
+    <video width="800" controls>
+        <source src="mp3/vq_video.mp4" type="video/mp4">
+        Brauzeriniz video dəstəkləmir.
+    </video>
+</div>
+
+</body>
+</html>
